@@ -83,7 +83,8 @@ namespace
 MTFE_PLUGIN_LOAD(const MTFE::LoadInterface* Interface)
 {
     MTFE::Init(Interface);
-    EnabledToggle = MTFE::Menu::AddToggle("bEnabled", "Solo Melee Combo",
+    MTFE::Menu::SetTitle("Solo Melee Combo");
+    EnabledToggle = MTFE::Menu::AddToggle("bEnabled", "Enabled",
                                           "The player who starts a melee combo can continue it on their own, without the partner.", true);
     MTFE::Log::Info("Solo Melee Combo loaded");
     return MTFE::RegisterListener(OnMessage);
