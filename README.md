@@ -9,7 +9,7 @@ In the game, when a melee move staggers a Majini into a combo state (Chris's hoo
 
 * **The combo prompt for the player who started it**, on every Majini that has combos.
 * Nothing else changes: the moves, their damage and the partner's own follow-ups are the game's.
-* **Settings in the game's menu**: Extras > Special Settings > MODS > Solo Melee Combo (on/off).
+* **Settings in the game's menu**: Play Game > Special Settings > Mods > Solo Melee Combo (on/off).
 
 ## How It Works
 
@@ -24,7 +24,7 @@ When a hit opens a combo, the enemy's brain (`uEmIntel10`, `uEmIntel20`, `uEmInt
 
 1. Install MTFE.
 2. Copy `SoloMeleeCombo.dll` into `<game>\MTFE\Plugins\`.
-3. Settings: Extras > Special Settings > MODS > Solo Melee Combo, saved in `<game>\MTFE\Config\SoloMeleeCombo.ini`. Log: `<game>\MTFE\Logs\SoloMeleeCombo.log`.
+3. Settings: Play Game > Special Settings > Mods > Solo Melee Combo, saved in `<game>\MTFE\Config\SoloMeleeCombo.ini`. Log: `<game>\MTFE\Logs\SoloMeleeCombo.log`.
 
 | Setting | Default | |
 | --- | --- | --- |

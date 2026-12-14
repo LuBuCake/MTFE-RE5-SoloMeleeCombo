@@ -18,7 +18,7 @@
 // vfunc 35 SelectDamageAction) marks that player in uEnemy::ActionFlags (bit 1 << (player + 1)); the damage action
 // that follows offers the combo prompt to every player except the marked one (RE/Game/Melee.h). This plugin hooks
 // that vfunc in the three brains and clears the mark right after it, so the prompt goes to everyone, the starter
-// included. The partner (AI or human) can still take it too. Toggle in Extras > Special Settings > MODS.
+// included. The partner (AI or human) can still take it too. Toggle in Play Game > Special Settings > Mods.
 
 #include <RE/RE5.h>
 #include <MTFE/MTFE.h>
