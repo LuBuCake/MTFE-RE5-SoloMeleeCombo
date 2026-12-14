@@ -18,7 +18,7 @@ When a hit opens a combo, the enemy's brain (`uEmIntel10`, `uEmIntel20`, `uEmInt
 ## Requirements
 
 * Resident Evil 5 (Steam, Gold Edition, version 1.2.0).
-* [MTFE](https://github.com/LuBuCake/MTFE) 1.0 or newer.
+* [MTFE](https://github.com/LuBuCake/MTFE) 1.1 or newer.
 
 ## Installing
 

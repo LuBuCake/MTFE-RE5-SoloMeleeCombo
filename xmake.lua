@@ -13,6 +13,8 @@ target("SoloMeleeCombo")
     add_rules("commonlibre5.plugin", {
         name = "SoloMeleeCombo",
         author = "LuBuCake",
+        title = "Solo Melee Combo",
+        description = "Finish melee combos on enemies without a partner",
     })
     set_symbols("debug")
     add_files("src/**.cpp")
